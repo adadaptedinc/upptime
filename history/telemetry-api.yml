@@ -1,7 +1,7 @@
 url: $SECRET_TELEMETRY_API
 status: up
 code: 200
-responseTime: 64
-lastUpdated: 2026-12-27T23:08:29.457Z
+responseTime: 118
+lastUpdated: 2026-12-28T23:08:22.995Z
 startTime: 2026-10-12T15:00:00.000Z
 generator: Upptime <https://github.com/upptime/upptime>
